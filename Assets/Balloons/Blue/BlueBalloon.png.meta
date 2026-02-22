@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: c5a99c267c3c1451b92b2e1b64a0fd97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 78591708107887540
+    second: BlueBalloon_0
+  - first:
+      213: -8832363358933035091
+    second: BlueBalloon_1
+  - first:
+      213: 5139268586713791646
+    second: BlueBalloon_2
+  - first:
+      213: 586527874870357492
+    second: BlueBalloon_3
+  - first:
+      213: -7704173966298311105
+    second: BlueBalloon_4
+  - first:
+      213: -6858865928518695830
+    second: BlueBalloon_5
+  - first:
+      213: 3105392820408980535
+    second: BlueBalloon_6
+  - first:
+      213: -6712598421523572849
+    second: BlueBalloon_7
+  - first:
+      213: -7800802222794474576
+    second: BlueBalloon_8
+  - first:
+      213: -7765707023697391724
+    second: BlueBalloon_9
+  - first:
+      213: -183870158347932205
+    second: BlueBalloon_10
+  - first:
+      213: -4437569033997237898
+    second: BlueBalloon_11
+  - first:
+      213: 9222519813735058146
+    second: BlueBalloon_12
+  - first:
+      213: -5751381491167669735
+    second: BlueBalloon_13
+  - first:
+      213: -2340855593551650584
+    second: BlueBalloon_14
+  - first:
+      213: -3783995166078563945
+    second: BlueBalloon_15
+  - first:
+      213: 7283951970952158264
+    second: BlueBalloon_16
+  - first:
+      213: -449253354745869288
+    second: BlueBalloon_17
+  - first:
+      213: 4373171426888060150
+    second: BlueBalloon_18
+  - first:
+      213: -4552779121640308763
+    second: BlueBalloon_19
+  - first:
+      213: 674028854121237049
+    second: BlueBalloon_20
+  - first:
+      213: 2898917342952769414
+    second: BlueBalloon_21
+  - first:
+      213: -8455711180755866338
+    second: BlueBalloon_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueBalloon_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 120
+        width: 30
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3df0cfdb6371100800000000000000
+      internalID: 78591708107887540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 120
+        width: 31
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7de9722542d6580800000000000000
+      internalID: -8832363358933035091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 118
+        width: 31
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c3664fc89525740800000000000000
+      internalID: 5139268586713791646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_3
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 117
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd2380aef3c32800800000000000000
+      internalID: 586527874870357492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_4
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 117
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f361afa9896451590800000000000000
+      internalID: -7704173966298311105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 117
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a640d9027c960d0a0800000000000000
+      internalID: -6858865928518695830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_6
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 119
+        width: 30
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734968c2152981b20800000000000000
+      internalID: 3105392820408980535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_7
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 117
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f875d3dec4f08d2a0800000000000000
+      internalID: -6712598421523572849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_8
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 115
+        width: 30
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbf14375bbfdb390800000000000000
+      internalID: -7800802222794474576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_9
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 114
+        width: 31
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc2ce3b9aaa3490800000000000000
+      internalID: -7765707023697391724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_10
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 113
+        width: 30
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd60eea013c27df0800000000000000
+      internalID: -183870158347932205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_11
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 113
+        width: 31
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671425e89769a62c0800000000000000
+      internalID: -4437569033997237898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_12
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 111
+        width: 31
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea0ea758e8fcff70800000000000000
+      internalID: 9222519813735058146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_13
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 111
+        width: 31
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912d133810dfe20b0800000000000000
+      internalID: -5751381491167669735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 6
+        width: 30
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e02ed37d3c938fd0800000000000000
+      internalID: -2340855593551650584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_15
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 4
+        width: 31
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7998716e17c8c7bc0800000000000000
+      internalID: -3783995166078563945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_16
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 6
+        width: 31
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c1c9db9bbc51560800000000000000
+      internalID: 7283951970952158264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_17
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 6
+        width: 31
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c4830447ee3c9f0800000000000000
+      internalID: -449253354745869288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 8
+        width: 31
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc0d812e30a0bc30800000000000000
+      internalID: 4373171426888060150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_19
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 10
+        width: 30
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef70d1b28741d0c0800000000000000
+      internalID: -4552779121640308763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_20
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 11
+        width: 30
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a8242fba1aa5900800000000000000
+      internalID: 674028854121237049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 12
+        width: 30
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6874bebd6f50b3820800000000000000
+      internalID: 2898917342952769414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueBalloon_22
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 13
+        width: 30
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d6fbb3b7747aa80800000000000000
+      internalID: -8455711180755866338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueBalloon_0: 78591708107887540
+      BlueBalloon_1: -8832363358933035091
+      BlueBalloon_10: -183870158347932205
+      BlueBalloon_11: -4437569033997237898
+      BlueBalloon_12: 9222519813735058146
+      BlueBalloon_13: -5751381491167669735
+      BlueBalloon_14: -2340855593551650584
+      BlueBalloon_15: -3783995166078563945
+      BlueBalloon_16: 7283951970952158264
+      BlueBalloon_17: -449253354745869288
+      BlueBalloon_18: 4373171426888060150
+      BlueBalloon_19: -4552779121640308763
+      BlueBalloon_2: 5139268586713791646
+      BlueBalloon_20: 674028854121237049
+      BlueBalloon_21: 2898917342952769414
+      BlueBalloon_22: -8455711180755866338
+      BlueBalloon_3: 586527874870357492
+      BlueBalloon_4: -7704173966298311105
+      BlueBalloon_5: -6858865928518695830
+      BlueBalloon_6: 3105392820408980535
+      BlueBalloon_7: -6712598421523572849
+      BlueBalloon_8: -7800802222794474576
+      BlueBalloon_9: -7765707023697391724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

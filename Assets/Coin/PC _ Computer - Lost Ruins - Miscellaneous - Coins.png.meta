@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 13a83367102c841dba77dd28ca76b174
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5914858363497163160
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_0
+  - first:
+      213: -5892420951706721594
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_1
+  - first:
+      213: 2575180970451999179
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_2
+  - first:
+      213: 8178191304815684731
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_3
+  - first:
+      213: 1231179624347334175
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_4
+  - first:
+      213: -9064295472290616140
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_5
+  - first:
+      213: 8247717271236047101
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_6
+  - first:
+      213: 4794485847049408398
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_7
+  - first:
+      213: -2538759572820936504
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_8
+  - first:
+      213: -7859770681343599158
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_9
+  - first:
+      213: -1602786572904361463
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_10
+  - first:
+      213: 549587609496158066
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_11
+  - first:
+      213: -3075134234222511501
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_12
+  - first:
+      213: 9096663362011191958
+    second: PC _ Computer - Lost Ruins - Miscellaneous - Coins_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d00b18a33aeda0800000000000000
+      internalID: -5914858363497163160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2a3722d5ae93ea0800000000000000
+      internalID: -5892420951706721594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc91320e271ecb320800000000000000
+      internalID: 2575180970451999179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 18
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c2abc69a5ce7170800000000000000
+      internalID: 8178191304815684731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 9
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16fbe36857061110800000000000000
+      internalID: 1231179624347334175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_5
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcafeaea47253280800000000000000
+      internalID: -9064295472290616140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_6
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 18
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0f0efe827c57270800000000000000
+      internalID: 8247717271236047101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 9
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f8402c97f698240800000000000000
+      internalID: 4794485847049408398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8b2e39e9384ccd0800000000000000
+      internalID: -2538759572820936504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 9
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd1c7a453c7ce290800000000000000
+      internalID: -7859770681343599158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90215479a12c1c9e0800000000000000
+      internalID: -1602786572904361463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_11
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 9
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f79fcd40780a700800000000000000
+      internalID: 549587609496158066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_12
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a368ce4bde255d0800000000000000
+      internalID: -3075134234222511501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Lost Ruins - Miscellaneous - Coins_13
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 18
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69adcfda127dd3e70800000000000000
+      internalID: 9096663362011191958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 405178e2b874e4a16998553003946c9a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_0: -5914858363497163160
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_1: -5892420951706721594
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_10: -1602786572904361463
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_11: 549587609496158066
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_12: -3075134234222511501
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_13: 9096663362011191958
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_2: 2575180970451999179
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_3: 8178191304815684731
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_4: 1231179624347334175
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_5: -9064295472290616140
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_6: 8247717271236047101
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_7: 4794485847049408398
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_8: -2538759572820936504
+      PC _ Computer - Lost Ruins - Miscellaneous - Coins_9: -7859770681343599158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
